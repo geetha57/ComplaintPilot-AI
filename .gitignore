@@ -1,0 +1,20 @@
+# --- Python / Backend ---
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.db
+.env
+app/uploads/*
+!app/uploads/.gitkeep
+
+# --- Node / Frontend ---
+node_modules/
+dist/
+.env
+.env.local
+
+# --- OS / Editor ---
+.DS_Store
+.vscode/
+.idea/

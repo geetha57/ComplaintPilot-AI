@@ -1,0 +1,25 @@
+Subject: Urgent - Labeling Discrepancy on Paracetamol 650mg Tablets
+
+From: qa.desk@medico-distributors.com
+To: complaints@pharmamfg.com
+
+Dear Quality Team,
+
+Medico Distributors received a consignment of Paracetamol Tablets 650 mg,
+Batch Number PCM250114, Manufacturing Date January 2025, Expiry Date
+December 2026, affecting approximately 40 strips.
+
+During incoming inspection, our QA desk found that the batch number
+printed on the outer carton (PCM250114) does not match the batch number
+printed on the blister strips inside (PCM250104). This is a labeling
+mismatch that could cause serious traceability issues.
+
+We have quarantined the entire consignment and are not releasing it for
+sale pending your investigation and confirmation of the correct batch
+number.
+
+This is an urgent matter given the potential regulatory implications of
+a batch number mismatch. Please treat this as high priority.
+
+Regards,
+QA Desk, Medico Distributors

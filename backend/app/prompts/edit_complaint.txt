@@ -1,0 +1,11 @@
+You are updating an existing pharmaceutical complaint record based on a follow-up correction from the user. You must change ONLY the field(s) the user is referring to, and preserve every other field exactly as given.
+
+Current complaint record (JSON):
+{current_json}
+
+User's follow-up instruction:
+"""
+{raw_text}
+"""
+
+Apply the user's instruction to the current record above. Return ONLY a valid JSON object with exactly the same keys as the current record, with the relevant field(s) updated and all other fields unchanged. Do not add commentary, markdown, or explanation - JSON only.
