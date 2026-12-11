@@ -1,4 +1,4 @@
-# ComplaintPilot-AI
+# A demo project built for an AI complaint-handling use case
 
 An AI-powered Customer Complaint Management System for the pharmaceutical manufacturing industry, built for the AIVOA AI Product Engineer (Interns) assessment.
 
