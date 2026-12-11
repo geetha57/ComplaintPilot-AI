@@ -1,4 +1,4 @@
-# AIVOA Complaint Copilot
+# ComplaintPilot-AI
 
 An AI-powered Customer Complaint Management System for the pharmaceutical manufacturing industry, built for the AIVOA AI Product Engineer (Interns) assessment.
 
