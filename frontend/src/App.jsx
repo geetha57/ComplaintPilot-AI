@@ -42,7 +42,7 @@ export default function App() {
     <div className="app-shell">
       <Toast toast={toast} />
       <header className="app-header">
-        <h1>AIVOA Complaint Copilot</h1>
+        <h1>ComplaintPilot</h1>
         <p>AI-powered customer complaint management for pharmaceutical QMS</p>
       </header>
 
