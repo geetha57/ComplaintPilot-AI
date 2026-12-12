@@ -39,7 +39,7 @@ def _run_graph(raw_text: str, previous_complaint: dict, previous_risk: dict) -> 
 
 @router.get("/")
 def health_check():
-    return {"status": "ok", "message": "AIVOA Complaint Copilot API is running"}
+    return {"status": "ok", "message": "ComplaintPilot API is running"}
 
 
 @router.post("/chat", response_model=ChatResponse)
