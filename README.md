@@ -1,6 +1,6 @@
 # A project built for an AI complaint-handling use case
 
-An AI-powered Customer Complaint Management System for the pharmaceutical manufacturing industry, built for the AIVOA AI Product Engineer (Interns) assessment.
+An AI-powered Customer Complaint Management System for the pharmaceutical manufacturing industry, built for the ComplaintPilot AI Product Engineer (Interns) assessment.
 
 Instead of manually filling out a complaint form, a QA/Customer Support user chats naturally with an AI Copilot (or uploads a complaint PDF). The AI extracts structured complaint data, auto-fills the complaint form, generates an initial risk assessment (severity, priority, root cause, next action), and lets the user review/edit before committing the record to the QMS database.
 
@@ -18,7 +18,7 @@ Instead of manually filling out a complaint form, a QA/Customer Support user cha
 
 ## How it works
 
-1. User types a natural-language complaint (or pastes an email) into the **AIVOA Copilot** chat panel, or uploads a complaint PDF.
+1. User types a natural-language complaint (or pastes an email) into the **ComplaintPilot** chat panel, or uploads a complaint PDF.
 2. The message (or extracted PDF text) is sent to the FastAPI backend, which runs it through a **LangGraph workflow**:
    - **Intent node** - decides if this is a brand-new complaint or a follow-up correction to one already on screen
    - **Extract node** (new complaints) - calls Groq to pull structured fields (customer, product, batch number, dates, category, description) out of free text
@@ -31,7 +31,7 @@ Instead of manually filling out a complaint form, a QA/Customer Support user cha
 ## Project Structure
 
 ```
-aivoa-complaint-system/
+ComplaintPilot/
 ├── backend/
 │   ├── app/
 │   │   ├── langgraph/
