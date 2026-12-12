@@ -84,7 +84,7 @@ export default function ChatPanel({ onError }) {
     <div className="panel chat-panel">
       <div className="chat-header">
         <div>
-          <h2 className="panel-title">🧪 AIVOA Copilot</h2>
+          <h2 className="panel-title">🧪 ComplaintPilot</h2>
           <p className="panel-subtitle">Drop complaint files or paste text below.</p>
         </div>
         <span className="online-dot" title="Online" />
