@@ -14,7 +14,7 @@ from app.config import settings
 Base.metadata.create_all(bind=engine)
 
 app = FastAPI(
-    title="AIVOA Complaint Copilot API",
+    title="ComplaintPilot API",
     description="AI-powered pharmaceutical complaint management backend",
     version="1.0.0",
 )
